@@ -1,0 +1,542 @@
+/*ESTILO GERAL*/
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: white;
+    height: 100vh;
+}
+/*ANIMAÇÃO POR TODO O MEU SITE*/
+ #mover {
+      animation: mover both;
+      animation-timeline: view(80% 0%);
+    }
+    @keyframes mover {
+      from {
+        opacity: 0;
+        transform: translateY(0) scale(0);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(360deg) scale(1);
+      }
+    }
+/*ANIMAÇÃO POR TODO O MEU SITE*/
+h2.titulo {
+    color: black;
+    text-align: center;
+    font-size: 30px;
+}
+
+h2.titulo span {
+    color: #180f4a;
+
+}
+
+button:hover,
+.btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #000;
+    transition: .2s;
+    transform: scale(1.05);
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.btn-contacto button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #180f4a;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+/*ESTILO DO CABEÇALHO*/
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+header a {
+    color: #5c5c5c;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+header.menu-mobile a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav li {
+    list-style-type: none;
+}
+
+header nav.menu-mobile ul li {
+    display: inline-block;
+    padding: 0 40px;
+
+}
+.menu-desktop ul{ 
+    display: flex;
+    margin-left:120px;
+    gap:35px;
+
+}
+.menu-desktop{
+    width:100%;
+   
+    display:flex;
+    justify-content:space-around;
+}
+
+
+/* ESTILO DO MENU MOBILE*/
+.btn-abrir {
+    color: #180f4a;
+    font-size: 40px;
+    
+}
+
+
+.menu-mobile {
+    background-color: white;
+    width: 0%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 999;
+    overflow: hidden;
+    transition: .5s;
+}
+/*FAZ ABRIR COM A CLASS CRIADA COM OU NO JS*/
+.menu-mobile.abrir-menu{
+    width: 70%;
+}
+/*FAZ ABRIR COM A CLASS CRIADA COM OU NO JS*/
+
+.menu-mobile.abrir-menu ~ .overlay-menu{
+    display: block;
+}
+.menu-mobile nav ul {
+    text-align: right;
+}
+
+.menu-mobile ul li a {
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 20px 8%;
+    display: block;
+}
+
+.menu-mobile ul li a:hover {
+    background-color: #180f4a;
+    color: white;
+}
+
+.menu-mobile .btn-fechar {
+    padding: 20px 5%;
+}
+
+.menu-mobile .btn-fechar i {
+    color: #180f4a;
+    font-size: 35px;
+    cursor: pointer;
+}
+.btn-abrir i{
+       cursor: pointer;
+}
+.overlay-menu {
+    background-color: #000000d5;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 888;
+    display: none;
+}
+.btn-abrir i{
+    display:none;
+}
+
+
+
+
+/*EFEITO DA BORDA DOS LINKS*/
+.link-efeito {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+}
+
+.link-efeito::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #180f4a;
+    transition: width 0.3s ease-in-out;
+}
+
+.link-efeito:hover::after {
+    width: 100%;
+}
+
+/*EFEITO DA BORDA DOS LINKS*/
+
+
+
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.txt-topo-site h1 {
+    color: black;
+    font-size: 50px;
+    line-height: 40px;
+}
+
+.txt-topo-site h1 span {
+    color: #180f4a;
+    font-size: 84px;
+}
+
+.txt-topo-site p {
+    color: black;
+    margin: 40px 0;
+}
+
+.img-topo-site img {
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 30px;
+    }
+}
+
+section {
+    animation: entrar .9s ease-out;
+}
+
+@keyframes entrar {
+    0% {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+/*ESTILO DAS ESPECIALIDADES*/
+
+section.especialidades {
+    padding: 40px 4%;
+    color: black;
+}
+
+section .flex {
+    gap: 60px;
+}
+
+.especialidades-box {
+    color: black;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 40px;
+    transition: .4s;
+}
+
+.especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 9px rgba(255, 255, 255, 0.746);
+}
+
+.especialidades-box h3 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+.especialidades-box img{
+
+}
+
+
+/*ESTILO do SOBRE*/
+section.sobre {
+    padding: 100px 4%;
+}
+
+.flex {
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre .txt-sobre {
+    color: black;
+}
+
+.txt-sobre h2 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.txt-sobre h2 span {
+    color: #180f4a;
+    display: block;
+}
+
+.txt-sobre p {
+    margin: 20px 0;
+    text-align: justify;
+}
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    background-color: #180f4a;
+    font-size: 20px;
+    cursor: pointer;
+    margin: 0 8px;
+    transition: .4s;
+    color:white;
+}
+
+/*ESTILO do PORTFÓLIO*/
+section.portfolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #a1a3a1;
+}
+
+section.portfolio .flex {
+    justify-content: space-around;
+}
+
+.img-port {
+    margin-top: 60px;
+    width: 360px;
+    height: 460px;
+    background-color: #039d09;
+    background-size: cover;
+    border-radius: 50px;
+    cursor: pointer;
+    background-position: 100% 0;
+    transition: 8s;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+
+}
+
+.overlay {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.752);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bolder;
+    color: white;
+    opacity: 0;
+    transition: .4s linear;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+/*ESTILO do FORMULARIO DE CONTATO*/
+section.formulario {
+    padding: 80px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color: #000;
+    padding: 20px 15px;
+    outline: 0;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 15px;
+}
+
+form textarea {
+    resize: none;
+    height: 200px;
+}
+
+.btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: border;
+
+}
+
+.btn-enviar input {
+    width: 120px;
+    background-color: #180f4a;
+    color: white;
+    font-weight: border;
+    cursor: pointer;
+    transition: .2s;
+}
+
+/*ESTILO do FOOTER*/
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+.line-footer a {
+    text-decoration: none;
+}
+
+.borda {
+    border-top: #180f4a solid 2px;
+}
+
+footer {
+    padding: 60px 4%;
+    box-shadow: 0 0 40px 10px #a3a1a1;
+}
+
+footer .flex {
+    justify-content: space-between;
+}
+
+/*MEDIA QUERIS*/
+
+@media screen and (max-width: 1020px) {
+
+    .btn-abrir i{
+        display:block;
+    }
+    .flex {
+        flex-direction: column;
+    }
+
+    .topo-do-site .flex {
+        flex-direction: column-reverse;
+    }
+
+    .menu-desktop,
+    .btn-contacto {
+        display: none;
+    }
+
+    section.topo-do-site {
+        padding: 20px 8%;
+    }
+
+    .txt-topo-site h1 {
+        font-size: 35px;
+        line-height: 33px;
+    }
+
+    section.especialidade {
+        padding: 40px 9%;
+    }
+
+    section.sobre {
+        padding: 80px 9%;
+    }
+
+    .sobre .txt-sobre h2 {
+        font-size: 30px;
+        line-height: 35px;
+        text-align: center;
+    }
+
+    .sobre .flex {
+        flex-direction: column-reverse;
+    }
+
+    .btn-social {
+        text-align: center;
+    }
+
+    .img-sobre img {
+        width: 97%;
+    }
+
+    section.portfolio {
+        padding: 80px 9%;
+    }
+
+    .img-port {
+        margin-top: 60px;
+        width: 100%;
+    }
+
+    footer .line-footer {
+        text-align: center;
+    }
+
+}
